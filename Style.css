@@ -1,0 +1,76 @@
+
+body {
+  background: linear-gradient(135deg, #fdf3d7 0%, #f5d78e 100%);
+  font-family: 'Poppins', sans-serif;
+  color: #2c251d;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.brand-title,
+.section-title {
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+
+.navbar-nav .nav-link {
+  font-weight: 500;
+  margin: 0 8px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #f4b41a !important;
+}
+
+
+.hero-card {
+  background-color: rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  border-top: 5px solid #d49b1a;
+}
+
+
+.artifact-card {
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #ffffff;
+}
+
+.artifact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15) !important;
+}
+
+.artifact-img {
+  height: 300px;
+  object-fit: cover; 
+  width: 100%;
+}
+
+
+.wiki {
+  background: linear-gradient(135deg, #212529 0%, #343a40 100%);
+  color: #ffffff;
+  border-bottom: 5px solid #d49b1a;
+}
+
+.btn-gold {
+  background-color: #f4b41a;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: #ffca42;
+  color: #000000;
+  transform: scale(1.04);
+}
